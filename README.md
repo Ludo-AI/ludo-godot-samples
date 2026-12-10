@@ -14,6 +14,7 @@ asset generator. The code is ours, written for the videos.
 | [deckbuilder](samples/deckbuilder) | Storm Keeper: a roguelike deckbuilder battle with a card hand fan, enemy intents, rewards and hits that land; every card from one painting's style. Now with two holiday packs, Winter Lights (Christmas) and Hallow's Tide (Halloween), switched at launch with `-- pack=` | [How to make a game like Slay the Spire in Godot](https://youtu.be/AnD9mlPijDk); the packs: [Claude Code game assets](https://youtu.be/a7ci6Bxj8ys) | [Storm Keeper](https://ludoaigames.itch.io/storm-keeper-godot-deckbuilder) |
 | [ai-vfx-for-games](samples/ai-vfx-for-games) | Cinder's Fight: a fox mage's battle with AI-made explosions, fireballs, lightning and an aura, set up with Add blend, one-shot effects that free themselves and effect lights | [AI VFX for games](https://youtu.be/eAcue8riqqo) | [Cinder's Fight](https://ludoaigames.itch.io/cinders-fight-godot-vfx) |
 | [ai-3d-props-one-level](samples/ai-3d-props-one-level) | Smuggler's Cove: one Godot level dressed with 25 AI 3D props (barrels, crates, a cannon, a rowboat), reskinned with AI textures, with collision built in code and lights | [AI 3D props for one level](https://youtu.be/MRzamkv3hIQ) | [Smuggler's Cove](https://ludoaigames.itch.io/smugglers-cove-godot-3d-props) |
+| [water-reflection](samples/water-reflection) | Water Reflection: a lake that mirrors the whole level with one small canvas_item shader (flip, tint and fade, ripple), in pixel art and Flat Design | (Instagram Reel, soon) | |
 
 ## Use them
 
