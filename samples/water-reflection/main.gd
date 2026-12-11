@@ -12,7 +12,7 @@ const SPEED := 30.0             # world units a second: one art pixel a frame at
 # Each style is the same scene with other pictures. k = picture pixels per world unit.
 # feet = the feet row in a hero frame, pier = [deck top, bottom of the posts], lamp = [post centre x, base y] (picture px)
 const STYLES := {
-	"pixel": {"k": 1.0, "feet": 124.0, "pier": [26.0, 56.0], "lamp": [73.0, 127.0], "filter": TEXTURE_FILTER_NEAREST},
+	"pixel": {"k": 1.0, "feet": 121.0, "pier": [26.0, 56.0], "lamp": [73.0, 126.0], "filter": TEXTURE_FILTER_NEAREST},
 	"flat": {"k": 4.0, "feet": 496.0, "pier": [148.0, 268.0], "lamp": [104.0, 534.0], "filter": TEXTURE_FILTER_LINEAR_WITH_MIPMAPS},
 }
 
